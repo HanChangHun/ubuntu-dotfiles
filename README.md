@@ -1,4 +1,4 @@
-# my-ubuntu-settings
+# Ubuntu Dotfiles
 
 ## Apply tmux settings
 
